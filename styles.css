@@ -284,8 +284,8 @@ body {
 }
 
 .ff-wrap { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: .4rem; }
-.ff-art { margin: 0; padding: .35rem; background: var(--win-bg); color: #e11d48; font: inherit; font-size: .5rem; font-weight: 700; line-height: 1.05; white-space: pre; text-shadow: 0 0 10px #e11d4888; }
-:root.dark .ff-art { color: #ff5577; text-shadow: 0 0 10px #ff557788; }
+.ff-art { margin: 0; padding: .35rem; background: var(--win-bg); color: #a80030; font: inherit; font-size: .5rem; font-weight: 700; line-height: 1.05; white-space: pre; text-shadow: 0 0 10px #a8003088; }
+:root.dark .ff-art { color: #e11d48; text-shadow: 0 0 10px #e11d4888; }
 .ff { margin: 0; font: inherit; font-size: .62rem; font-weight: 700; line-height: 1.15; font-variant-ligatures: none; white-space: pre; overflow-x: auto; max-width: 100%; }
 .ff-key { color: var(--accent); }
 .ff-title { color: var(--accent); }
