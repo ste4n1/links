@@ -284,9 +284,9 @@ body {
 }
 
 .ff-wrap { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: .6rem; }
-.ff-art { margin: 0; padding: .45rem; background: var(--win-bg); color: #a80030; font: inherit; font-size: .6rem; font-weight: 700; line-height: 1.05; white-space: pre; text-shadow: 0 0 10px #a8003088; }
+.ff-art { margin: 0; padding: .45rem; background: var(--win-bg); color: #e11d48; font: inherit; font-size: .6rem; font-weight: 700; line-height: 1.05; white-space: pre; text-shadow: 0 0 10px #e11d4888; }
 :root.dark .ff-art { color: #ff5577; text-shadow: 0 0 10px #ff557788; }
-.ff { margin: 0; font: inherit; font-size: .8rem; font-weight: 700; line-height: 1.25; font-variant-ligatures: none; white-space: pre-wrap; }
+.ff { margin: 0; font: inherit; font-size: .8rem; font-weight: 700; line-height: 1.25; font-variant-ligatures: none; white-space: pre; overflow-x: auto; max-width: 100%; }
 .ff-key { color: var(--accent); }
 .ff-title { color: var(--accent); }
 .ff-good { color: #0aa85c; }
