@@ -19,30 +19,30 @@
 
 :root {
   --cell: 96px;
-  --checker-a: #ffffff2b;
-  --checker-b: #ffffff9e;
-  --win-bg: #f2fff7f7;
-  --win-bg-extra: #dff6e8f7;
-  --win-fg: #062b18;
-  --win-border: #12a85f80;
-  --accent: #0b8c4d;
+  --checker-a: #ffffff24;
+  --checker-b: #ffffff8f;
+  --win-bg: #f3f4f6f7;
+  --win-bg-extra: #e6e7e9f7;
+  --win-fg: #2a2d31;
+  --win-border: #8a8f9680;
+  --accent: #5b6168;
   color-scheme: light;
 }
 :root.dark {
   --checker-a: #00000080;
-  --checker-b: #001a0dd9;
-  --win-bg: #07170ff5;
-  --win-bg-extra: #0b2417f7;
-  --win-fg: #d7ffe8;
-  --win-border: #22c55e88;
-  --accent: #4ade80;
+  --checker-b: #111315d9;
+  --win-bg: #16181af5;
+  --win-bg-extra: #1f2225f7;
+  --win-fg: #e6e7e8;
+  --win-border: #9a9fa688;
+  --accent: #c2c7cd;
   color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { min-height: 100dvh; margin: 0; }
 body {
-  background: linear-gradient(#04351e, #0bb86a) fixed;
+  background: linear-gradient(#5f656c, #b7bcc2) fixed;
   font-family: 'Feature Mono', monospace;
   font-size: 16px;
   overflow-x: hidden;
@@ -79,7 +79,7 @@ body {
   font-weight: 700;
   line-height: 1;
   letter-spacing: -.05em;
-  text-shadow: 0 4px 12px #00180b80;
+  text-shadow: 0 4px 12px #00000080;
   user-select: none;
   pointer-events: auto;
   cursor: pointer;
@@ -114,7 +114,7 @@ body {
   color: var(--win-fg);
   background: var(--win-bg);
   border: 1px solid var(--win-border);
-  box-shadow: 0 4px 14px #001a0d4d;
+  box-shadow: 0 4px 14px #00000040;
   font-size: .9rem;
 }
 @media (width >= 721px) {
@@ -209,7 +209,7 @@ body {
     animation: ghost-in .3s backwards;
   }
   .ghost.show:hover { font-weight: 700; }
-  :root.dark .ghost.show { color: #d7ffe8; }
+  :root.dark .ghost.show { color: #e6e7e8; }
 }
 @keyframes ghost-in { 0% { opacity: 0; translate: 0 8px; } }
 
@@ -289,8 +289,8 @@ body {
 .ff { margin: 0; font: inherit; font-size: .75rem; font-weight: 700; line-height: 1.2; font-variant-ligatures: none; white-space: pre; overflow-x: auto; max-width: 100%; }
 .ff-key { color: var(--accent); }
 .ff-title { color: var(--accent); }
-.ff-good { color: #0aa85c; }
-:root.dark .ff-good { color: #4ade80; }
+.ff-good { color: #6b7280; }
+:root.dark .ff-good { color: #c8ccd1; }
 @media (width <= 720px) { .ff { font-size: .68rem; } .ff-art { font-size: .5rem; } }
 
 .mc-row { display: flex; align-items: center; gap: .8rem; }
