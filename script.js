@@ -186,23 +186,4 @@ if (updated) {
   updated.textContent = `Updated on: ${now.getFullYear()}.${pad(now.getMonth() + 1)}.${pad(now.getDate())}`;
 }
 
-const nick = document.getElementById('nick');
-nick?.addEventListener('pointerdown', event => {
-  if (reduced()) return;
-  nick.classList.remove('boing');
-  nick.offsetHeight;
-  nick.classList.add('boing');
-  const count = 12;
-  for (let i = 0; i < count; i += 1) {
-    const leaf = document.createElement('span');
-    leaf.className = 'leaf';
-    leaf.style.left = `${event.clientX}px`;
-    leaf.style.top = `${event.clientY}px`;
-    leaf.style.setProperty('--size', `${12 + Math.random() * 18}px`);
-    leaf.style.setProperty('--drift', `${(Math.random() - .5) * 320}px`);
-    leaf.style.setProperty('--rot', `${(Math.random() < .5 ? -1 : 1) * (180 + Math.random() * 360)}deg`);
-    leaf.style.setProperty('--dur', `${1 + Math.random() * .8}s`);
-    document.body.append(leaf);
-    leaf.addEventListener('animationend', () => leaf.remove());
-  }
-});
+
